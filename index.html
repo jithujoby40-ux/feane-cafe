@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FEANE</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #121212;
+      color: #fff;
+    }
+
+/* Transparent Navbar */
+.navbar {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  position: absolute; /* makes it overlay hero */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Navbar links */
+.navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  user-select: none; /* removes text selection cursor */
+}
+
+.navbar .nav-link:hover {
+  color: #f8b500 !important;
+}
+
+/* Brand */
+.navbar-brand {
+  color: #fff !important;
+}
+
+
+
+    .hero {
+      background: url('./img/home%20cover.jpg') center/cover no-repeat;
+      height: 700px;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 50px;
+    }
+
+    .promo-card {
+      background-color: #232730;
+    }
+
+    .filters_menu {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin-top: 40px;
+      gap: 15px;
+    }
+
+    .filters_menu li {
+      padding: 10px 20px;
+      background: #f8b500;
+      border-radius: 30px;
+      cursor: pointer;
+      color: #fff;
+      transition: background 0.3s;
+    }
+
+    .filters_menu li.active, .filters_menu li:hover {
+      background: #ffa500;
+    }
+
+    .food_section {
+      background-color: #1d1d1d;
+      padding: 60px 0;
+    }
+
+    .heading_container h2 {
+      font-family: 'Pacifico', cursive;
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar (Transparent) -->
+<nav class="navbar navbar-expand-lg navbar-dark py-3">
+  <div class="container">
+    
+    <!-- Brand -->
+    <a class="navbar-brand fs-3 fw-bold" style="font-family: 'Pacifico', cursive;" href="#">
+      Feane
+    </a>
+
+    <!-- Toggler button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapsible menu -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto d-flex flex-column flex-lg-row gap-3 gap-lg-4 mt-3 mt-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#booking">Book Table</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+
+  <!-- Hero / Header Section -->
+  <div class="hero bg-dark text-white" id="#">
+    <div class="container">
+      <div class="row mt-5 pt-4">
+        <div class="col-md-6">
+          <h1 class="fw-bold">Fast Food Restaurant</h1>
+          <p class="lead">
+            Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam
+            quisquam esse error unde.
+          </p>
+          <a href="#" class="btn btn-warning rounded-pill px-4 py-2 mt-3">Order Now</a>
+        </div>
+        <div class="col-md-6 text-center">
+          <!-- Optional image -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Promotions Section -->
+  <section class="container my-5">
+    <div class="row g-4 justify-content-center">
+      <!-- Card 1 -->
+      <div class="col-md-5">
+        <div class="promo-card d-flex align-items-center p-3 rounded-4">
+          <img src="./img/b1.jpg" alt="Burger Offer" class="rounded-circle border border-warning border-4" style="width: 120px; height: 120px; object-fit: cover;">
+          <div class="ms-4">
+            <h5 class="mb-1" style="font-family: 'Pacifico', cursive;">Tasty Thursdays</h5>
+            <h3 class="mb-2">20% <small class="text-white-50">Off</small></h3>
+            <a href="#" class="btn btn-warning rounded-pill px-4 d-flex align-items-center">
+              Order Now <i class="bi bi-cart ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-5">
+        <div class="promo-card d-flex align-items-center p-3 rounded-4">
+          <img src="./img/pizza.jpg" alt="Pizza Offer" class="rounded-circle border border-warning border-4" style="width: 120px; height: 120px; object-fit: cover;">
+          <div class="ms-4">
+            <h5 class="mb-1" style="font-family: 'Pacifico', cursive;">Pizza Days</h5>
+            <h3 class="mb-2">15% <small class="text-white-50">Off</small></h3>
+            <a href="#" class="btn btn-warning rounded-pill px-4 d-flex align-items-center">
+              Order Now <i class="bi bi-cart ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Menu Section -->
+<section class="food_section layout_padding-bottom" id="menu">
+  <div class="container">
+    <div class="heading_container heading-center">
+      <h2>Our Menu</h2>
+    </div>
+    <ul class="filters_menu">
+      <!-- <li class="active" data-filter="*">All</li> -->
+      <li data-filter=".burger">Burger</li>
+      <li data-filter=".pizza">Pizza</li>
+      <li data-filter=".pasta">Pasta</li>
+      <li data-filter=".fries">Fries</li>
+    </ul>
+
+    <div class="row mt-5 g-4">
+      <!-- Chicken Burger -->
+      <div class="col-md-4 burger">
+        <div class="card h-100 bg-dark text-white">
+        <img src="./img/burger.png" class="card-img-top w-75 mx-auto" alt="Burger">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Chicken Burger</h5>
+            <p class="card-text flex-grow-1">Flavorful patty with cheese, veggies, and sauces.</p>
+            <p class="fw-bold text-warning">@199</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beef Burger -->
+      <div class="col-md-4 burger">
+        <div class="card h-100 bg-dark text-white">
+          <img src="./img/beef burger.png" class="card-img-top w-75 mx-auto" alt="Beef Burger">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Beef Burger</h5>
+            <p class="card-text flex-grow-1">Juicy beef patty with melted cheese.</p>
+            <p class="fw-bold text-warning">@299</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Veg Burger -->
+      <div class="col-md-4 burger">
+        <div class="card h-100 bg-dark text-white">
+          <img src="./img/veg burger.png" class="card-img-top  w-75 mx-auto" alt="Veg Burger">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Veg Burger</h5>
+            <p class="card-text flex-grow-1">Crispy veggie patty with cheese & fresh toppings.</p>
+            <p class="fw-bold text-warning">@149</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza 1 -->
+      <div class="col-md-4 pizza">
+        <div class="card h-100 bg-dark text-white">
+          <img src="./img/pizza card.png" class="card-img-top  w-75 mx-auto" alt="Pizza">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Cheesy Pizza</h5>
+            <p class="card-text flex-grow-1">Loaded with gooey cheese and fresh veggies.</p>
+            <p class="fw-bold text-warning">@399</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza 2 -->
+      <div class="col-md-4 pizza">
+        <div class="card h-100 bg-dark text-white">
+          <img src="./img/veg pizza.png" class="card-img-top  w-75 mx-auto" alt="Veggie Pizza">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Veggie Pizza</h5>
+            <p class="card-text flex-grow-1">Fresh vegetables topped with mozzarella cheese.</p>
+            <p class="fw-bold text-warning">@299</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mushroom Pizza -->
+      <div class="col-md-4 pizza">
+        <div class="card h-100 bg-dark text-white">
+          <img src="./img/mashroom pizza.png" class="card-img-top  w-75 mx-auto" alt="Mushroom Pizza">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Mushroom Pizza</h5>
+            <p class="card-text flex-grow-1">Topped with mushrooms, herbs & gooey cheese.</p>
+            <p class="fw-bold text-warning">@429</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pasta 1 -->
+      <div class="col-md-4 pasta">
+        <div class="card h-100 bg-dark text-white">
+          <img src="./img/pasta.png" class="card-img-top  w-75 mx-auto" alt="Pasta">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Creamy Pasta</h5>
+            <p class="card-text flex-grow-1">Pasta in white sauce with mushrooms & cheese.</p>
+            <p class="fw-bold text-warning">@149</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+          <!-- Pasta 2 -->
+      <div class="col-md-4 pasta">
+        <div class="card h-100 bg-dark text-white">
+          <img src="./img/spring pasta.png" class="card-img-top w-50 mx-auto" alt="Pasta">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Spring Pasta</h5>
+            <p class="card-text flex-grow-1">Pasta in white sauce with mushrooms & cheese.</p>
+            <p class="fw-bold text-warning">@149</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fries -->
+      <div class="col-md-4 fries">
+        <div class="card h-100 bg-dark text-white">
+          <img src="./img/fries.png" class="card-img-top  w-75 mx-auto" alt="Fries">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">French Fries</h5>
+            <p class="card-text flex-grow-1">Crispy outside, soft inside — classic fries!</p>
+            <p class="fw-bold text-warning">@119</p>
+            <a href="#" class="btn btn-warning btn-sm mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- about -->
+<section class="py-5 bg-dark text-white" id="about">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Left: Image -->
+      <div class="col-md-6 text-center">
+        <img src="./img/burger cover.png" class="img-fluid rounded w-75" alt="About Us">
+      </div>
+
+      <!-- Right: Text -->
+      <div class="col-md-6">
+        <h2 class="mb-4" style="font-family: 'Pacifico', cursive;">We Are Feane</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nisl vel tincidunt lacinia,
+          nunc est tincidunt est, eget aliquam lorem quam quis felis.
+        </p>
+        <a href="#" class="btn btn-warning mt-3">Read More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-dark text-white" id="booking">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left: Booking Form -->
+      <div class="col-md-7">
+        <h2 class="mb-4" style="font-family: 'Pacifico', cursive;">Book A Table</h2>
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name">
+          </div>
+
+          <div class="mb-3">
+            <input type="tel" class="form-control" placeholder="Phone Number">
+          </div>
+
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email">
+          </div>
+
+          <div class="mb-3">
+            <select class="form-control">
+              <option selected disabled>How many persons?</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4+</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <input type="date" class="form-control">
+          </div>
+
+          <button type="submit" class="btn btn-warning px-5 rounded-pill mt-5">Book Now</button>
+        </form>
+      </div>
+
+      <!-- Right: Map -->
+      <div class="col-md-5 mt-5 ">
+        <div class="ratio ratio-4x3">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3734.814117585179!2d76.29507327761462!3d9.997925364599848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d63be4f298d%3A0x7a39c5e89ed6eed2!2sFrank%20Eats%20-%20Filly!5e1!3m2!1sen!2sin!4v1757002159762!5m2!1sen!2sin" 
+            style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Testimonials Carousel -->
+<section class="py-5 bg-dark text-white" id="testimonials">
+  <div class="container">
+    <h2 class="text-center mb-4" style="font-family: 'Pacifico', cursive;">What Our Customers Say</h2>
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner text-center">
+
+        <div class="carousel-item active">
+          <p class="lead">"Best food I’ve ever had! Service was amazing."</p>
+          <small>- John Doe</small>
+        </div>
+
+        <div class="carousel-item">
+          <p class="lead">"Highly recommend the burgers. Juicy and flavorful!"</p>
+          <small>- Jane Smith</small>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+<!-- footer -->
+ <section class="py-5 bg-light text-dark" id="contact">
+  <div class="container">
+    <h2 class="text-center mb-4" style="font-family: 'Pacifico', cursive;">Contact Us</h2>
+    <div class="row">
+      <div class="col-md-4 text-center">
+        <i class="bi bi-geo-alt-fill fs-3 text-warning"></i>
+        <p>Near kakkand infopark</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <i class="bi bi-telephone-fill fs-3 text-warning"></i>
+        <p>9004661205</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <i class="bi bi-envelope-fill fs-3 text-warning"></i>
+        <p>feane@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-3 bg-dark text-center text-white">
+  <div class="container">
+    &copy; 2025 Feane. All rights reserved.
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
